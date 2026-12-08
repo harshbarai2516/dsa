@@ -180,6 +180,7 @@ class mediumArrays:
 
 
 
+
 arr = [1,5,7,3,5,9,8]
 
 arr1 = [1,5,7,3,5,9,8]
@@ -193,3 +194,6 @@ sol.linersearch(arr, k)
 solut= mediumArrays()
 
 print(solut.intersectionArr(arr1, arr2))
+
+
+print("Harsh")
