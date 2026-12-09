@@ -20,15 +20,7 @@ class BankAccount:
             self.__balance += amount
             self.transactions.append(f"Deposit: {amount}")
 
-        def  withdrawn(self, amount):
-            if amount <= 0:
-                raise ValueError("Amount must be positive")
-
-            if amount > self.__balance:
-                raise ValueError("Insufficient Balance")
-
-            self.__balance -= amount
-            self.transactions.append(f"Withdrawn: {amount}")
+      
 
 
         def get_balance(self):
