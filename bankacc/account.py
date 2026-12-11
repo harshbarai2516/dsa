@@ -24,7 +24,11 @@ class BankAccount:
             self.transactions.append(f"Withdrawn: {amount}")
 
 
-  
+        def get_balance(self):
+            return self.__balance
+
+        def get_transactions(self):
+            return self.transactions.copy()
 
         
 

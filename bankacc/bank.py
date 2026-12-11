@@ -9,19 +9,7 @@ class Bank:
         self.next_account_no = 1001
 
 
-        def create_account(self, name, initial_deposit = 0):
-
-            account_number = str(self.next_account_no)
-
-            account = BankAccount(
-                name, account_number, initial_deposit
-            )
-
-            self.account[account_number] = account
-
-            self.next_account_no += 1
-
-            return account
+       
 
         def find_Account(self, account_number):
             return self.accounts.get(str(account_number))
