@@ -15,13 +15,5 @@ while True:
 
     choice = input("Enter Choice: ")
 
-    try:
-        if choice == 1:
-            name = input("Name: ")
-            amount = float(input("Initial Deposit: "))
-            account = bank.create_account(name, amount)
-            print("Account Number: ", account.account_number)
 
-        elif choice in ["2" , "3" , "4" , "5" , "6"]:
-
-            acc_no
+        
