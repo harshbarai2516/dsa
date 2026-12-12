@@ -51,11 +51,7 @@ class Manager(Employee):
         print("Manager is managing the team")
 
 
-dev = Developer()
-manager = Manager()
 
-dev.work()
-manager.work()
 
 keyword = KeywordSearch("BM25", 10)
 vector = VectorSearch("pgvector", 1536)
