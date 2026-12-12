@@ -53,11 +53,3 @@ class Manager(Employee):
 
 
 
-keyword = KeywordSearch("BM25", 10)
-vector = VectorSearch("pgvector", 1536)
-
-keyword.display_info()
-keyword.search("Machine Learning")
-
-vector.display_info()
-vector.search("Machine Learning")
