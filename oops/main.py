@@ -32,6 +32,31 @@ class VectorSearch(SearchEngine):
         print(f"Embedding dimensions: {self.dimensions}")
 
 
+
+class Employee:
+
+    def work(self):
+        print("Employee is working")
+
+
+class Developer(Employee):
+
+    def work(self):
+        print("Developer is writing code")
+
+
+class Manager(Employee):
+
+    def work(self):
+        print("Manager is managing the team")
+
+
+dev = Developer()
+manager = Manager()
+
+dev.work()
+manager.work()
+
 keyword = KeywordSearch("BM25", 10)
 vector = VectorSearch("pgvector", 1536)
 
