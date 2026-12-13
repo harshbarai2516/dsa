@@ -23,6 +23,14 @@ class KeywordSearch(SearchEngine):
 
 class VectorSearch(SearchEngine):
 
+    def __init__(self, name: str, dimensions: int):
+        super().__init__(name)
+        self.dimensions = dimensions
+
+    def search(self, query: str):
+        print(f"Vector search for {query}")
+        print(f"Embedding dimensions: {self.dimensions}")
+
 
 
 class Employee:
