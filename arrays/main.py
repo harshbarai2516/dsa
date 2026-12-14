@@ -141,44 +141,6 @@ class mediumArrays:
 
         return union
 
-    def intersectionArr(self, arr1, arr2):
-
-        i , j = 0, 0
-        intersection = []
-
-        while i < len(arr1) and j < len(arr2):
-
-            if arr1[i] < arr2[j]:
-                i += 1
-
-            elif arr1[i] > arr2[j]:
-                j += 1
-
-            else:
-
-                if not intersection or intersection[-1] != arr1[i]:
-                    intersection.append(arr1[i])
-                i += 1
-                j += 1
-
-        return intersection
-
-    def majorityElement(self, arr):
-        candidate = None
-        count = 0
-
-        for val in arr:
-            if count == 0:
-                candidate = val
-
-            if val == candidate:
-                count += 1
-
-            else:
-                count -= 1
-
-
-
 
 
 arr = [1,5,7,3,5,9,8]
