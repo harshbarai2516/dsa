@@ -10,16 +10,6 @@ class SearchEngine:
         raise NotImplementedError("Implement search in subclass")
 
 
-class KeywordSearch(SearchEngine):
-
-    def __init__(self, name: str, max_results: int):
-        super().__init__(name)
-        self.max_results = max_results
-
-    def search(self, query: str):
-        print(f"Keyword search for {query}")
-        print(f"Maximum results: {self.max_results}")
-
 
 class VectorSearch(SearchEngine):
 
