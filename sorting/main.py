@@ -19,6 +19,56 @@ class learnsort:
 
         return arr
 
+    def insertion_Sort(self, arr):
+        for i in range(1, len(arr)):
+            key = arr[i]
+            j = i - 1
+
+            while j>=0 and arr[j] > key:
+                arr[j + 1] = arr[j]
+                j -= 1
+
+            arr[j+1] = key 
+
+        return arr
+
+    def merge_sort(self, arr):
+
+        if len(arr) <= 1:
+            return arr
+
+        mid = len(arr) // 2
+
+        lh = self.merge_sort(arr[:mid])
+        rh = self.merge_sort(arr[mid:])
+
+            
+        return self.merge(lh , rh)
+
+    def merge(self,l , r):
+        result = []
+
+        left = 0
+        right = 0
+
+        while left < len(l) and right < len(r):
+            if l[left] < r[right]:
+                result.append(l[left])
+                left+= 1
+            else:
+                result.append(r[right])
+                right+=1
+
+        while left < len(l):
+            result.append(l[left])
+            left+=1
+
+        while right < len(r):
+            result.append(r[right])
+            right+=1
+
+        return result
+
     def quick_sort(self, arr, low, high):
 
         if low < high:
