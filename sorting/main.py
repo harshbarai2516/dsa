@@ -32,6 +32,76 @@ class learnsort:
 
         return arr
 
+    def merge_sort(self, arr):
+
+        if len(arr) <= 1:
+            return arr
+
+        mid = len(arr) // 2
+
+        lh = self.merge_sort(arr[:mid])
+        rh = self.merge_sort(arr[mid:])
+
+            
+        return self.merge(lh , rh)
+
+    def merge(self,l , r):
+        result = []
+
+        left = 0
+        right = 0
+
+        while left < len(l) and right < len(r):
+            if l[left] < r[right]:
+                result.append(l[left])
+                left+= 1
+            else:
+                result.append(r[right])
+                right+=1
+
+        while left < len(l):
+            result.append(l[left])
+            left+=1
+
+        while right < len(r):
+            result.append(r[right])
+            right+=1
+
+        return result
+
+    def quick_sort(self, arr, low, high):
+
+        if low < high:
+
+            pivotI = self.partition(arr, low, high)
+
+            self.quick_sort(arr, low, pivotI - 1)
+            self.quick_sort(arr, pivotI + 1, high)
+
+
+    def partition(self, arr, low, high):
+
+        pivot = arr[low]
+        i = low 
+        j = high
+
+        while i < j:
+
+            while i <= high and arr[i] <= pivot:
+                i+=1
+
+            while j >= low and arr[j] > pivot:
+                j-=1
+
+            if i < j :
+                arr[i], arr[j] = arr[j], arr[i]
+
+        arr[low], arr[j] = arr[j], arr[low]
+
+        return j
+
+            
+
 
              
 
